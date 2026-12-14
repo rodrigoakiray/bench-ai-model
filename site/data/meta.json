@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T09:07:28+00:00",
-  "snapshot_date": "2026-12-07",
+  "generated_at": "2026-12-14T09:08:58+00:00",
+  "snapshot_date": "2026-12-14",
   "snapshots": [
     "2026-10-10",
     "2026-10-12",
@@ -11,16 +11,17 @@
     "2026-11-16",
     "2026-11-23",
     "2026-11-30",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-14"
   ],
   "primary_metric": "eci",
   "counts": {
-    "models": 512,
-    "with_price": 212,
+    "models": 516,
+    "with_price": 214,
     "batch": {
-      "unavailable": 100,
-      "official": 71,
-      "estimated": 41
+      "unavailable": 99,
+      "official": 73,
+      "estimated": 42
     }
   },
   "benchmarks": {
